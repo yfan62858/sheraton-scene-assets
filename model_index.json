@@ -1,0 +1,275 @@
+[
+  {
+    "id": "hotel705",
+    "name": "7052 ver3 飯店房間",
+    "group": "場景",
+    "model": "assets/scenes/room7052/7052_ver3_0925.usda",
+    "preview": "previews/hotel705.jpg"
+  },
+  {
+    "id": "hotel705bath",
+    "name": "7052 浴室與三條毛巾配置",
+    "group": "場景",
+    "model": "assets/scenes/room7052/bathroom_towels.usda",
+    "preview": "previews/hotel705bath.jpg"
+  },
+  {
+    "id": "floor7",
+    "name": "喜來登 7 樓簡化場景",
+    "group": "場景",
+    "model": "assets/scenes/floor7/sheraton_floor.usda",
+    "preview": "previews/floor7.jpg"
+  },
+  {
+    "id": "cola",
+    "name": "可口可樂 250 mL",
+    "group": "獨立物件",
+    "model": "assets/objects/cola/cola_can.usda",
+    "preview": "previews/cola.jpg"
+  },
+  {
+    "id": "towel_bath",
+    "name": "浴巾",
+    "group": "獨立物件",
+    "model": "assets/objects/towels/bath/settled.usda",
+    "preview": "previews/towel_bath.jpg"
+  },
+  {
+    "id": "towel_hand",
+    "name": "手巾",
+    "group": "獨立物件",
+    "model": "assets/objects/towels/hand/settled.usda",
+    "preview": "previews/towel_hand.jpg"
+  },
+  {
+    "id": "towel_square",
+    "name": "小方巾",
+    "group": "獨立物件",
+    "model": "assets/objects/towels/square/settled.usda",
+    "preview": "previews/towel_square.jpg"
+  },
+  {
+    "id": "carton",
+    "name": "飲料紙盒",
+    "group": "程式生成物件",
+    "model": "assets/objects/carton/carton.usda",
+    "preview": "previews/carton.jpg"
+  },
+  {
+    "id": "tray",
+    "name": "竹木托盤",
+    "group": "程式生成物件",
+    "model": "assets/objects/tray/tray.usda",
+    "preview": "previews/tray.jpg"
+  },
+  {
+    "id": "desk",
+    "name": "木紋工作桌",
+    "group": "程式生成物件",
+    "model": "assets/objects/desk/desk.usda",
+    "preview": "previews/desk.jpg"
+  },
+  {
+    "id": "purifier",
+    "name": "空氣清淨機",
+    "group": "已拆出房間物件",
+    "model": "assets/objects/purifier/purifier.usda",
+    "preview": "previews/purifier.jpg"
+  },
+  {
+    "id": "tub",
+    "name": "浴缸",
+    "group": "已拆出房間物件",
+    "model": "assets/objects/tub/tub.usda",
+    "preview": "previews/tub.jpg"
+  },
+  {
+    "id": "bedding",
+    "name": "床鋪與寢具",
+    "group": "已拆出房間物件",
+    "model": "assets/objects/bedding/bedding.usda",
+    "preview": "previews/bedding.jpg"
+  },
+  {
+    "id": "bin",
+    "name": "雙格垃圾桶",
+    "group": "已拆出房間物件",
+    "model": "assets/objects/bin/bin.usda",
+    "preview": "previews/bin.jpg"
+  },
+  {
+    "id": "fridge",
+    "name": "小冰箱",
+    "group": "已拆出房間物件",
+    "model": "assets/objects/fridge/fridge.usda",
+    "preview": "previews/fridge.jpg"
+  },
+  {
+    "id": "bedset",
+    "name": "床組與床頭櫃",
+    "group": "已拆出房間物件",
+    "model": "assets/objects/bedset/bedset.usda",
+    "preview": "previews/bedset.jpg"
+  },
+  {
+    "id": "kettle",
+    "name": "電熱水壺",
+    "group": "已拆出房間物件",
+    "model": "assets/objects/kettle/kettle.usda",
+    "preview": "previews/kettle.jpg"
+  },
+  {
+    "id": "minibar",
+    "name": "迷你吧檯面",
+    "group": "已拆出房間物件",
+    "model": "assets/objects/minibar/minibar.usda",
+    "preview": "previews/minibar.jpg"
+  },
+  {
+    "id": "organizer",
+    "name": "茶包備品收納盒",
+    "group": "已拆出房間物件",
+    "model": "assets/objects/organizer/organizer.usda",
+    "preview": "previews/organizer.jpg"
+  },
+  {
+    "id": "pillows",
+    "name": "枕頭組",
+    "group": "已拆出房間物件",
+    "model": "assets/objects/pillows/pillows.usda",
+    "preview": "previews/pillows.jpg"
+  },
+  {
+    "id": "nightstand",
+    "name": "床邊櫃",
+    "group": "已拆出房間物件",
+    "model": "assets/objects/nightstand/nightstand.usda",
+    "preview": "previews/nightstand.jpg"
+  },
+  {
+    "id": "bathroomset",
+    "name": "衛浴設備組",
+    "group": "已拆出房間物件",
+    "model": "assets/objects/bathroomset/bathroomset.usda",
+    "preview": "previews/bathroomset.jpg"
+  },
+  {
+    "id": "singlebed",
+    "name": "單人床",
+    "group": "已拆出房間物件",
+    "model": "assets/objects/singlebed/singlebed.usda",
+    "preview": "previews/singlebed.jpg"
+  },
+  {
+    "id": "entrydoor",
+    "name": "木製房門",
+    "group": "已拆出房間物件",
+    "model": "assets/objects/entrydoor/entrydoor.usda",
+    "preview": "previews/entrydoor.jpg"
+  },
+  {
+    "id": "water",
+    "name": "礦泉水瓶",
+    "group": "已拆出房間物件",
+    "model": "assets/objects/water/water.usda",
+    "preview": "previews/water.jpg"
+  },
+  {
+    "id": "mug",
+    "name": "杯子",
+    "group": "已拆出房間物件",
+    "model": "assets/objects/mug/mug.usda",
+    "preview": "previews/mug.jpg"
+  },
+  {
+    "id": "tea",
+    "name": "茶包",
+    "group": "已拆出房間物件",
+    "model": "assets/objects/tea/tea.usda",
+    "preview": "previews/tea.jpg"
+  },
+  {
+    "id": "cookie",
+    "name": "餅乾包",
+    "group": "已拆出房間物件",
+    "model": "assets/objects/cookie/cookie.usda",
+    "preview": "previews/cookie.jpg"
+  },
+  {
+    "id": "tissue",
+    "name": "面紙盒",
+    "group": "完整房間內物件",
+    "model": "assets/objects/tissue/tissue.usda",
+    "preview": "previews/tissue.jpg"
+  },
+  {
+    "id": "phone",
+    "name": "電話",
+    "group": "完整房間內物件",
+    "model": "assets/objects/phone/phone.usda",
+    "preview": "previews/phone.jpg"
+  },
+  {
+    "id": "remote",
+    "name": "電視遙控器",
+    "group": "完整房間內物件",
+    "model": "assets/objects/remote/remote.usda",
+    "preview": "previews/remote.jpg"
+  },
+  {
+    "id": "alarm",
+    "name": "電子鬧鐘",
+    "group": "完整房間內物件",
+    "model": "assets/objects/alarm/alarm.usda",
+    "preview": "previews/alarm.jpg"
+  },
+  {
+    "id": "memo",
+    "name": "便條紙與筆",
+    "group": "完整房間內物件",
+    "model": "assets/objects/memo/memo.usda",
+    "preview": "previews/memo.jpg"
+  },
+  {
+    "id": "armchair",
+    "name": "扶手椅與座墊",
+    "group": "完整房間內物件",
+    "model": "assets/objects/armchair/armchair.usda",
+    "preview": "previews/armchair.jpg"
+  },
+  {
+    "id": "roundtable",
+    "name": "圓桌",
+    "group": "完整房間內物件",
+    "model": "assets/objects/roundtable/roundtable.usda",
+    "preview": "previews/roundtable.jpg"
+  },
+  {
+    "id": "curtain",
+    "name": "窗簾",
+    "group": "完整房間內物件",
+    "model": "assets/objects/curtain/curtain.usda",
+    "preview": "previews/curtain.jpg"
+  },
+  {
+    "id": "tv",
+    "name": "電視牆與壁掛櫃",
+    "group": "完整房間內物件",
+    "model": "assets/objects/tv/tv.usda",
+    "preview": "previews/tv.jpg"
+  },
+  {
+    "id": "showerbottle",
+    "name": "淋浴備品瓶",
+    "group": "完整房間內物件",
+    "model": "assets/objects/showerbottle/showerbottle.usda",
+    "preview": "previews/showerbottle.jpg"
+  },
+  {
+    "id": "paper",
+    "name": "揉紙團",
+    "group": "程式生成物件",
+    "model": "assets/objects/paper/paper.usda",
+    "preview": "previews/paper.jpg"
+  }
+]

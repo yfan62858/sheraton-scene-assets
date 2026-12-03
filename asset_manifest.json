@@ -1,0 +1,747 @@
+[
+  {
+    "path": "assets/objects/alarm/alarm.usda",
+    "bytes": 275693,
+    "sha256": "9979078bbfc081ae24d8bce39420966f2cf87ecf41476dfc98a6a649fbdaaf90"
+  },
+  {
+    "path": "assets/objects/armchair/armchair.usda",
+    "bytes": 1176044,
+    "sha256": "51512f7a1ee69d67b16f32b7ad772a39f29f46036a435552c95ee7d36dce65b0"
+  },
+  {
+    "path": "assets/objects/bathroomset/bathroomset.usda",
+    "bytes": 3641049,
+    "sha256": "8e469a77879bf7717be78cb61f2f81bfe5d0f33daaae96d83f70a696dbcb1ae1"
+  },
+  {
+    "path": "assets/objects/bathroomset/textures/042a60f26688_7052_Vanity_Side_finish.png",
+    "bytes": 170108,
+    "sha256": "042a60f266880870fcce82f0f59ccb044c5dd25f0666945e46497630a6f74455"
+  },
+  {
+    "path": "assets/objects/bathroomset/textures/22e90b49b18a_7052_Vanity_Lower_Shelf_finish.png",
+    "bytes": 198656,
+    "sha256": "22e90b49b18a41e5d3cdb2f9cb9da61356df2e61e74135797bdb8a95bf1e16ed"
+  },
+  {
+    "path": "assets/objects/bathroomset/textures/352f86e0939b_7052_Vanity_Wood_Apron_finish.png",
+    "bytes": 159985,
+    "sha256": "352f86e0939b48e5d2e97ed4aa8036d79ca99f8d99ce8d7a557e63b0aaed9bd0"
+  },
+  {
+    "path": "assets/objects/bathroomset/textures/46872d0e3699_color_165165165.hdr",
+    "bytes": 109,
+    "sha256": "46872d0e369948ccf15b173ab6da6afdd6c6b31b5920096a0c153887b300f07c"
+  },
+  {
+    "path": "assets/objects/bathroomset/textures/723b9ba001c3_7052_Vanity_Drawer_Front_finish.png",
+    "bytes": 85757,
+    "sha256": "723b9ba001c351ed37d2839d3ae14704603deb7fd5e704aec7897395cffcf203"
+  },
+  {
+    "path": "assets/objects/bathroomset/textures/b7764eb15ade_7052_Bathroom_Stone_Back_Wall.png",
+    "bytes": 196356,
+    "sha256": "b7764eb15ade7f401929700ccfb2c35bf436213e60d4e633a99a24afc47a71be"
+  },
+  {
+    "path": "assets/objects/bathroomset/textures/c49e8a4cb0d6_7052_Bathroom_Stone_Right_Wall.png",
+    "bytes": 240973,
+    "sha256": "c49e8a4cb0d602fb48bf9f13c2cd1be290322e7b01701447d1fd0e084f547c6c"
+  },
+  {
+    "path": "assets/objects/bathroomset/textures/dffc04209f1a_7052_Vanity_Side.001_finish.png",
+    "bytes": 170095,
+    "sha256": "dffc04209f1a12686711cec980e84880392c3f6f0d208be470929c24486161ce"
+  },
+  {
+    "path": "assets/objects/bathroomset/textures/eb34f53f9f13_7052_Vanity_Stone_Counter_finish.png",
+    "bytes": 282246,
+    "sha256": "eb34f53f9f13ab902f542f492b491aa13a2ade87e9e4932a0a347a296c9fd9bd"
+  },
+  {
+    "path": "assets/objects/bedding/bedding.usda",
+    "bytes": 312913,
+    "sha256": "98d443430bacc991fdee120a2ca9c9787c9b46565902433676ed437ad17228c6"
+  },
+  {
+    "path": "assets/objects/bedding/textures/46872d0e3699_color_165165165.hdr",
+    "bytes": 109,
+    "sha256": "46872d0e369948ccf15b173ab6da6afdd6c6b31b5920096a0c153887b300f07c"
+  },
+  {
+    "path": "assets/objects/bedset/bedset.usda",
+    "bytes": 12267456,
+    "sha256": "56d5a50a029575b2ee30068ea3d96589d031cfc1150ad92442c12f37ee89915d"
+  },
+  {
+    "path": "assets/objects/bedset/textures/25962fa27b3f_hotel_satin_stripes.png",
+    "bytes": 1425,
+    "sha256": "25962fa27b3f8e529fcff8c44e4f2040078e40bc80f7ea7d8de8985ac52b2274"
+  },
+  {
+    "path": "assets/objects/bedset/textures/3072274af75c_7052_Flat_Walnut_Counter_wood.png",
+    "bytes": 165299,
+    "sha256": "3072274af75c130add3e2d273beb6af30e2ea494e589864857886b846733bb65"
+  },
+  {
+    "path": "assets/objects/bedset/textures/46872d0e3699_color_165165165.hdr",
+    "bytes": 109,
+    "sha256": "46872d0e369948ccf15b173ab6da6afdd6c6b31b5920096a0c153887b300f07c"
+  },
+  {
+    "path": "assets/objects/bin/bin.usda",
+    "bytes": 651092,
+    "sha256": "370255298609dc0afc73187f37cc672d60e40b3a5868a7a293d723ac2bd3aa88"
+  },
+  {
+    "path": "assets/objects/bin/textures/46872d0e3699_color_165165165.hdr",
+    "bytes": 109,
+    "sha256": "46872d0e369948ccf15b173ab6da6afdd6c6b31b5920096a0c153887b300f07c"
+  },
+  {
+    "path": "assets/objects/carton/carton.usda",
+    "bytes": 226049,
+    "sha256": "5228acea9e6fb013f250e7dfc8d2d238c628c8120c9433f89bf96b80b0664e70"
+  },
+  {
+    "path": "assets/objects/carton/textures/41df83ddb2f2_S__33062948_0.jpg",
+    "bytes": 2657097,
+    "sha256": "41df83ddb2f2ed6b54266d5bee41be69b34713517f244ca8d7597df3d4135ee6"
+  },
+  {
+    "path": "assets/objects/carton/textures/4b3ab06f18a5_S__33062945_0.jpg",
+    "bytes": 2472455,
+    "sha256": "4b3ab06f18a56a82425b5ae21d47b1c227129e85614699aec483e42723ab2e27"
+  },
+  {
+    "path": "assets/objects/carton/textures/573ebf90f966_S__33062947_0.jpg",
+    "bytes": 2660410,
+    "sha256": "573ebf90f9667dabdc1e893d945f40017290407753b8959438a82ca685a19d31"
+  },
+  {
+    "path": "assets/objects/carton/textures/a93362e8d44d_S__33062946_0.jpg",
+    "bytes": 2855634,
+    "sha256": "a93362e8d44dc8b669ddd33ff9aa15a6e9a653e9b36aac2402e578487988d6f4"
+  },
+  {
+    "path": "assets/objects/carton/textures/b4f5ac9be115_S__33062950_0.jpg",
+    "bytes": 2180429,
+    "sha256": "b4f5ac9be115c27650c4ac3aab0af920bcc70cbc88bef2d50ce4608146e1dd98"
+  },
+  {
+    "path": "assets/objects/cola/bottom.jpg",
+    "bytes": 2723770,
+    "sha256": "c933544fe3724822087a5d04e4e16368388f33ec47c4e3fccc35ab96a2a7cd2b"
+  },
+  {
+    "path": "assets/objects/cola/cola_can.usda",
+    "bytes": 1776467,
+    "sha256": "d07de68a57c9b2c7ff15782293ea5d3fe5aeef4d74fca2fd2382071685131e23"
+  },
+  {
+    "path": "assets/objects/cola/label_atlas.png",
+    "bytes": 8987581,
+    "sha256": "02e8f588a3346eb9da9a81ae2f653deeecf8177ca0c52f517e8b79fcb347953a"
+  },
+  {
+    "path": "assets/objects/cola/top.jpg",
+    "bytes": 2523636,
+    "sha256": "691251bac10ee85f3404fdfb11dc76a7bd1d1bc1e9439592e9e0271be358d1bc"
+  },
+  {
+    "path": "assets/objects/cookie/cookie.usda",
+    "bytes": 3330730,
+    "sha256": "58e86dc94168e115c78b86f0f1f95efc7e637a8a09ed6cb291519ee4beb45a44"
+  },
+  {
+    "path": "assets/objects/cookie/cookiepack2.usda",
+    "bytes": 3330730,
+    "sha256": "3a407543059d91d2b916e14ac7acfdc96d79d1e6a961734cb324f4f485c5071c"
+  },
+  {
+    "path": "assets/objects/curtain/curtain.usda",
+    "bytes": 4352230,
+    "sha256": "fa2f192b77732f08d5010998a44ecc88d2f6c98e75ddc15c7b950973f4fcfb04"
+  },
+  {
+    "path": "assets/objects/desk/desk.usda",
+    "bytes": 6707,
+    "sha256": "ccb605c91d9afa3a557175b69d1294b2368015ea3f5fef572d52613793135119"
+  },
+  {
+    "path": "assets/objects/desk/textures/283f7d25991e_reference.png",
+    "bytes": 2651228,
+    "sha256": "283f7d25991e0a24382b46b5fc5a7d4945bdf7aa2c93ad7674ed591a7f549e6d"
+  },
+  {
+    "path": "assets/objects/entrydoor/entrydoor.usda",
+    "bytes": 20730,
+    "sha256": "d1e0362aad29244fbfc3712534b29409bd5073953fcbde0f519236e2b3193e09"
+  },
+  {
+    "path": "assets/objects/entrydoor/textures/46872d0e3699_color_165165165.hdr",
+    "bytes": 109,
+    "sha256": "46872d0e369948ccf15b173ab6da6afdd6c6b31b5920096a0c153887b300f07c"
+  },
+  {
+    "path": "assets/objects/entrydoor/textures/5120fe1c4620_entry_door_wood.png",
+    "bytes": 608988,
+    "sha256": "5120fe1c4620de4420c2e24f6ef8179e2395032c38ff253486679067131c80a0"
+  },
+  {
+    "path": "assets/objects/fridge/fridge.usda",
+    "bytes": 549378,
+    "sha256": "38383a88d6dd43947ca9d28b75aa3f7debeddbc15ee9ba5bb73bcc061f51c961"
+  },
+  {
+    "path": "assets/objects/fridge/textures/46872d0e3699_color_165165165.hdr",
+    "bytes": 109,
+    "sha256": "46872d0e369948ccf15b173ab6da6afdd6c6b31b5920096a0c153887b300f07c"
+  },
+  {
+    "path": "assets/objects/kettle/kettle.usda",
+    "bytes": 648786,
+    "sha256": "b8a116999b74f9602c3b51fe4d203639104d572a78624c85d25823a136b86229"
+  },
+  {
+    "path": "assets/objects/kettle/textures/46872d0e3699_color_165165165.hdr",
+    "bytes": 109,
+    "sha256": "46872d0e369948ccf15b173ab6da6afdd6c6b31b5920096a0c153887b300f07c"
+  },
+  {
+    "path": "assets/objects/memo/memo.usda",
+    "bytes": 852729,
+    "sha256": "8d405aacb291e087929cd33fb3c4975413097ad14b7fe6aba80d15d0dd94d6fe"
+  },
+  {
+    "path": "assets/objects/minibar/minibar.usda",
+    "bytes": 102747,
+    "sha256": "a8179f5e5381370e136d4492c56a1b67a8c9ef6ee9593ceb333fe73eb2210ce5"
+  },
+  {
+    "path": "assets/objects/minibar/textures/3072274af75c_7052_Flat_Walnut_Counter_wood.png",
+    "bytes": 165299,
+    "sha256": "3072274af75c130add3e2d273beb6af30e2ea494e589864857886b846733bb65"
+  },
+  {
+    "path": "assets/objects/minibar/textures/46872d0e3699_color_165165165.hdr",
+    "bytes": 109,
+    "sha256": "46872d0e369948ccf15b173ab6da6afdd6c6b31b5920096a0c153887b300f07c"
+  },
+  {
+    "path": "assets/objects/minibar/textures/9a31e50a1528_7052_Minibar_Backsplash_wood.png",
+    "bytes": 160206,
+    "sha256": "9a31e50a1528c19c922280d1929220d85c9bea1ee0aaa7fffd957daddad2c7a1"
+  },
+  {
+    "path": "assets/objects/mug/mug.usda",
+    "bytes": 326973,
+    "sha256": "75bf38e8d808425e4c9e1f6cffacd7b8b5af49e190adfb86b1745ec4c4408d93"
+  },
+  {
+    "path": "assets/objects/mug/mug2.usda",
+    "bytes": 327020,
+    "sha256": "d04fdae1cfe336861d29a3d9a6d117e90897f98078c769a84a8237e16fd85253"
+  },
+  {
+    "path": "assets/objects/nightstand/nightstand.usda",
+    "bytes": 1018074,
+    "sha256": "a067a37d309b3716ab55aa6a839503794e63867d0a5a46384e47fae491af3e2d"
+  },
+  {
+    "path": "assets/objects/nightstand/textures/46872d0e3699_color_165165165.hdr",
+    "bytes": 109,
+    "sha256": "46872d0e369948ccf15b173ab6da6afdd6c6b31b5920096a0c153887b300f07c"
+  },
+  {
+    "path": "assets/objects/nightstand/textures/f39b10e2753f_side_nightstand_marble.png",
+    "bytes": 935059,
+    "sha256": "f39b10e2753f940bee6dedf2db698eb436b6422d8647890c7df5e977861ed484"
+  },
+  {
+    "path": "assets/objects/organizer/organizer.usda",
+    "bytes": 13053314,
+    "sha256": "fef4cac58b0b4b9186c98624a2209bbae4fad2c19810fcb57d89d82695eede6a"
+  },
+  {
+    "path": "assets/objects/organizer/textures/46872d0e3699_color_165165165.hdr",
+    "bytes": 109,
+    "sha256": "46872d0e369948ccf15b173ab6da6afdd6c6b31b5920096a0c153887b300f07c"
+  },
+  {
+    "path": "assets/objects/paper/paper.usda",
+    "bytes": 15892,
+    "sha256": "1af776d944d8a0988ead71516a9353f55a6c388c9dd208a1688339e7b7e0df8f"
+  },
+  {
+    "path": "assets/objects/phone/phone.usda",
+    "bytes": 5798003,
+    "sha256": "5955472852192d3fa56cb7f854cc3824629023018bcd6b57faefa4c4f81fc3c1"
+  },
+  {
+    "path": "assets/objects/pillows/pillows.usda",
+    "bytes": 2394791,
+    "sha256": "b5a9a65e6055dd06b7f0e284c243313a823d78935261f9311ce150fac91d457f"
+  },
+  {
+    "path": "assets/objects/pillows/textures/46872d0e3699_color_165165165.hdr",
+    "bytes": 109,
+    "sha256": "46872d0e369948ccf15b173ab6da6afdd6c6b31b5920096a0c153887b300f07c"
+  },
+  {
+    "path": "assets/objects/purifier/purifier.usda",
+    "bytes": 1259603,
+    "sha256": "b5d4d7a9a2276b8a7279e33750399faa77cbaf0818f3ee2c7a28ce3c37ed729d"
+  },
+  {
+    "path": "assets/objects/purifier/textures/46872d0e3699_color_165165165.hdr",
+    "bytes": 109,
+    "sha256": "46872d0e369948ccf15b173ab6da6afdd6c6b31b5920096a0c153887b300f07c"
+  },
+  {
+    "path": "assets/objects/remote/remote.usda",
+    "bytes": 2285676,
+    "sha256": "49705db9515978b31ed19ce41a4f32e3685d43aa417cd13655f6d06d5f8fb172"
+  },
+  {
+    "path": "assets/objects/roundtable/roundtable.usda",
+    "bytes": 65676,
+    "sha256": "2818f0bd6f5d25ecfb0062384271dd43305e622016de138e322cf023bc1f41e1"
+  },
+  {
+    "path": "assets/objects/showerbottle/showerbottle.usda",
+    "bytes": 98529,
+    "sha256": "c9edb4c4875b7046623c464a6dd39912ae22ceb390e7261670445fa7f4337faf"
+  },
+  {
+    "path": "assets/objects/singlebed/singlebed.usda",
+    "bytes": 430110,
+    "sha256": "b3caa52a1dabf60a5085bd4bd0fb73631999cceadba79b4249125cb8461a0c7c"
+  },
+  {
+    "path": "assets/objects/singlebed/textures/46872d0e3699_color_165165165.hdr",
+    "bytes": 109,
+    "sha256": "46872d0e369948ccf15b173ab6da6afdd6c6b31b5920096a0c153887b300f07c"
+  },
+  {
+    "path": "assets/objects/tea/tea.usda",
+    "bytes": 964492,
+    "sha256": "102591b5cf88e641b0a8aa513dfe556ab96d92ed40ea4d729b56c61f1fa7df84"
+  },
+  {
+    "path": "assets/objects/tea/tea2.usda",
+    "bytes": 842847,
+    "sha256": "674861e4e10915ff2e9b9db7b0b573f635a82e890ef86d2483a38524750df41d"
+  },
+  {
+    "path": "assets/objects/tea/tea3.usda",
+    "bytes": 871448,
+    "sha256": "9fef99341d1b5b4447bfc61bae23faf28eda3c0a026be3debe1aaf2f71094af8"
+  },
+  {
+    "path": "assets/objects/tissue/tissue.usda",
+    "bytes": 8990445,
+    "sha256": "849dd5b6dc29cdd6fbefd1189cc61050c8ae3dffb4cf78dbc8d867fbf3542c01"
+  },
+  {
+    "path": "assets/objects/towels/bath/settled.usda",
+    "bytes": 1052776,
+    "sha256": "d97b458a596b42223a7ddb75e87a7d93829d33c86b9c353ada1e91a89963a348"
+  },
+  {
+    "path": "assets/objects/towels/bath/source.usda",
+    "bytes": 1493382,
+    "sha256": "0e90cef6afa6a9867a30f30e9b6e08d37741d18a07ff3a7127c49c26f96ca6c4"
+  },
+  {
+    "path": "assets/objects/towels/bath/textures/bath_towel_white.png",
+    "bytes": 6231305,
+    "sha256": "ddbacdca4e274062b1f7f3004b226101bf6942529527b263961ce8736c9a785e"
+  },
+  {
+    "path": "assets/objects/towels/hand/settled.usda",
+    "bytes": 250765,
+    "sha256": "103bf84beed5cb971b2630e1269c3e4a263149515a0a198f321f4655f0e09702"
+  },
+  {
+    "path": "assets/objects/towels/hand/source.usda",
+    "bytes": 345078,
+    "sha256": "28fe80874018321edfcba27d82b4586dde63df333ad8b9ae3e19ac669cce4c04"
+  },
+  {
+    "path": "assets/objects/towels/hand/textures/hand_towel_white.png",
+    "bytes": 1389100,
+    "sha256": "a47baf6254e1949921da79541cc6072b3fbb6ef1ff329cb10e29d6f764a12dac"
+  },
+  {
+    "path": "assets/objects/towels/square/settled.usda",
+    "bytes": 96262,
+    "sha256": "25a52eba32ab033c2f9db8dd30faf7a8b0e6cf72c4086ff6a7ad2b832927ba91"
+  },
+  {
+    "path": "assets/objects/towels/square/source.usda",
+    "bytes": 121532,
+    "sha256": "9e5c3980e422c9ff4ae3fbeec81ab8b93081bc6369f6483297567d47b965b4c5"
+  },
+  {
+    "path": "assets/objects/towels/square/textures/square_towel_white.png",
+    "bytes": 505114,
+    "sha256": "35cff67c4b9fd60487e49f69faa166286a56daacc0232fa7e81ff847c5d12987"
+  },
+  {
+    "path": "assets/objects/tray/textures/81d85099fdf7_bamboo.png",
+    "bytes": 257033,
+    "sha256": "81d85099fdf7fe895300b2a09f041ad66233fa289f4331c6bf3361fc73cd5ea2"
+  },
+  {
+    "path": "assets/objects/tray/tray.usda",
+    "bytes": 9902,
+    "sha256": "5685d07212292cccabf56e21eb62762f42afa33779d970427fabc0b6c53f9b60"
+  },
+  {
+    "path": "assets/objects/tub/textures/46872d0e3699_color_165165165.hdr",
+    "bytes": 109,
+    "sha256": "46872d0e369948ccf15b173ab6da6afdd6c6b31b5920096a0c153887b300f07c"
+  },
+  {
+    "path": "assets/objects/tub/textures/4f549fdf3e61_0c8969a77a8f62254f4a32eabdb24694.jpg",
+    "bytes": 1194008,
+    "sha256": "4f549fdf3e61734cebbff2bd2ed17f02cd38a0647a86b0b37f3b9d7dec0adee5"
+  },
+  {
+    "path": "assets/objects/tub/textures/79dcfe693f06_7c6efa05c65200ab9082bd2a051e7673.jpg",
+    "bytes": 1222296,
+    "sha256": "79dcfe693f06b25e24ee95eeabdd374895dfb3eb0c527948d2de584d423f67f4"
+  },
+  {
+    "path": "assets/objects/tub/textures/7bce2132bc4b_45c987851c0cd56836c6da76882a43d0.jpg",
+    "bytes": 1201816,
+    "sha256": "7bce2132bc4b51cf65fae78298d136041b4e0caeaee90cb4b2656fbb4267f61f"
+  },
+  {
+    "path": "assets/objects/tub/textures/91ae52e21572_144d411053c582f5f60bf318f5a726c1.jpg",
+    "bytes": 1394492,
+    "sha256": "91ae52e21572ac3a248af64ed875cd50b3c203db0faf3c2ad8ea628d04a097a8"
+  },
+  {
+    "path": "assets/objects/tub/tub.usda",
+    "bytes": 3826615,
+    "sha256": "04a4d8c161365c3eee221fd485e8ff929f125c26f3a7f299c06f204e508f7493"
+  },
+  {
+    "path": "assets/objects/tv/textures/568bead908d9_WALL WHITE.jpg",
+    "bytes": 1486,
+    "sha256": "568bead908d97169d43891870a3a259626c3b3c2d672c9594e1eeb9942811794"
+  },
+  {
+    "path": "assets/objects/tv/tv.usda",
+    "bytes": 71755,
+    "sha256": "b761917136592ac47cfd6a5526f42c117f3e5a9c27ff78218d5cb077f6c2be13"
+  },
+  {
+    "path": "assets/objects/water/water.usda",
+    "bytes": 2202051,
+    "sha256": "616843852e345a46611809eb4d17ce541e00eb9b4a6cad46365810ee32951af6"
+  },
+  {
+    "path": "assets/objects/water/water2.usda",
+    "bytes": 2202546,
+    "sha256": "f3fd18365c67e1d2a4a629dea1f0f96b9e5e1155afe4aba08dc0f03b9cc479c3"
+  },
+  {
+    "path": "assets/scenes/floor7/sheraton_floor.usda",
+    "bytes": 179450,
+    "sha256": "78952f68ae92d89f80d556290f37c51314175bcf529026bd87a38a7dcd580cb2"
+  },
+  {
+    "path": "assets/scenes/room7052/7052_ver3_0925.usda",
+    "bytes": 133504998,
+    "sha256": "d297ecf1580ffd11ef32e76be304c64532cb757228fcaa6d2ee05dd617412c65"
+  },
+  {
+    "path": "assets/scenes/room7052/bathroom_towels.usda",
+    "bytes": 1486,
+    "sha256": "4241e4270913a4c61d0e49ad9d01a23af912803e41936088bbaa2e11a0d5c59b"
+  },
+  {
+    "path": "assets/scenes/room7052/source/7052_ver2_fixed_balcony_glass.blend",
+    "bytes": 65813013,
+    "sha256": "11c9e3abd36fefd98d0be446ccd65c4691ece7b2c7b41c0ef3eb41cab1797c20"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/0c8969a77a8f62254f4a32eabdb24694.jpg",
+    "bytes": 1194008,
+    "sha256": "4f549fdf3e61734cebbff2bd2ed17f02cd38a0647a86b0b37f3b9d7dec0adee5"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/144d411053c582f5f60bf318f5a726c1.jpg",
+    "bytes": 1394492,
+    "sha256": "91ae52e21572ac3a248af64ed875cd50b3c203db0faf3c2ad8ea628d04a097a8"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/45c987851c0cd56836c6da76882a43d0.jpg",
+    "bytes": 1201816,
+    "sha256": "7bce2132bc4b51cf65fae78298d136041b4e0caeaee90cb4b2656fbb4267f61f"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/7052_Flat_Walnut_Counter_wood.png",
+    "bytes": 165299,
+    "sha256": "3072274af75c130add3e2d273beb6af30e2ea494e589864857886b846733bb65"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/7c6efa05c65200ab9082bd2a051e7673.jpg",
+    "bytes": 1222296,
+    "sha256": "79dcfe693f06b25e24ee95eeabdd374895dfb3eb0c527948d2de584d423f67f4"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/abstractwallart3dmodel_basecolor.JPEG",
+    "bytes": 4506593,
+    "sha256": "3ae49748e201513a07f2bb431a69f799277be1c1425e729733a5a414106d7e53"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/armchair3dmodel_basecolor.JPEG",
+    "bytes": 5586402,
+    "sha256": "106b9c5956315dcc309f10525959484c539a0506913ff200ce1f1d98903ade0d"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/bath_beige_large_tile.png",
+    "bytes": 299392,
+    "sha256": "22dd1f32455a0fc6424f2bd4c6b58768f882637f2445f903535946dc3c176bba"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/bath_beige_speckled_stone.png",
+    "bytes": 814092,
+    "sha256": "6d71204a61ec78c812138b77719503013adfbd832a636a736e4a1d24990f3572"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/bench_white_grey_marble.png",
+    "bytes": 835236,
+    "sha256": "d57eed6c961ee54537584b95c827a570e499be5d727a10b6933cf630e85ab8e3"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/chromebathroomhinge3dmodel_tripo_part_0_basecolor.JPEG",
+    "bytes": 172177,
+    "sha256": "9a41ed4d969fcd1f840e9e03cc7bf12e9263f9da182d9c077c7438c09ec00fb4"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/chromebathroomhinge3dmodel_tripo_part_12_basecolor.JPEG",
+    "bytes": 2646,
+    "sha256": "cb07dbdc16de9379bc4720d8e6bdea50f5304f9b58961bcb4abf7e99f5dc8537"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/chromebathroomhinge3dmodel_tripo_part_13_basecolor.JPEG",
+    "bytes": 2618,
+    "sha256": "a3d04e9895a3e2b62bdfd2a24409a4eedb3fc1f6b363ac3d9bb2082ec3fdbc11"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/chromebathroomhinge3dmodel_tripo_part_14_basecolor.JPEG",
+    "bytes": 4653,
+    "sha256": "1a7b9b719bbc5568cbed5abb481aaf4e2a4be57c299297092b1df9331ecc9dd5"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/chromebathroomhinge3dmodel_tripo_part_15_basecolor.JPEG",
+    "bytes": 1973,
+    "sha256": "53a6bf7110b00b888492b9243d0ed65c1156aa5fdab4c851ca07384705703a70"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/chromebathroomhinge3dmodel_tripo_part_16_basecolor.JPEG",
+    "bytes": 1018,
+    "sha256": "39abaca3689e6f22203c3f1a74ba5c8077588e256029989b289bef31669dc055"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/chromebathroomhinge3dmodel_tripo_part_17_basecolor.JPEG",
+    "bytes": 869,
+    "sha256": "2d8ad2a61f6e8ac4d8616636fbbf425a977647c0a29919c2d325012b134c6c6c"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/chromebathroomhinge3dmodel_tripo_part_18_basecolor.JPEG",
+    "bytes": 3422,
+    "sha256": "1cd6937f74c5a9f79ce7bca8b705ec2ea19fcb6f266d557fe630100a22b4e166"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/chromebathroomhinge3dmodel_tripo_part_19_basecolor.JPEG",
+    "bytes": 920,
+    "sha256": "fb52dc924b71dbf40ee49ab4fd4e0c0666f0bf2aff7379e850adc86b37e96951"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/chromebathroomhinge3dmodel_tripo_part_1_basecolor.JPEG",
+    "bytes": 149561,
+    "sha256": "f1c15cf347ab34585205113ead0ad0deaeb1365136e288ac8e718de24d8b99ea"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/chromebathroomhinge3dmodel_tripo_part_20_basecolor.JPEG",
+    "bytes": 1041,
+    "sha256": "37d7771d7bdaf49edae1227008dc1bc5d20eaabfee01a69934919568fe980e2f"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/chromebathroomhinge3dmodel_tripo_part_21_basecolor.JPEG",
+    "bytes": 1400,
+    "sha256": "ac7f7374d570fab07dda14ac0a2021adfd61bafffdb75e170fa15692d33d5631"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/chromebathroomhinge3dmodel_tripo_part_22_basecolor.JPEG",
+    "bytes": 863,
+    "sha256": "f98dc4c21c14d98ca685e4b595b7f03d91d3ab0b083b4de25ea8e89b6ce05381"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/chromebathroomhinge3dmodel_tripo_part_23_basecolor.JPEG",
+    "bytes": 1187,
+    "sha256": "d224aa16dcb52c62905a7e264b8cc15ebad6d64b1fb12ed1a7118e9b61d0b74f"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/chromebathroomhinge3dmodel_tripo_part_25_basecolor.JPEG",
+    "bytes": 746,
+    "sha256": "a95bafc76f1e46f63dbccedf76977fd1b056090b713b65b1ea264cc803bbeea1"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/chromebathroomhinge3dmodel_tripo_part_26_basecolor.JPEG",
+    "bytes": 799,
+    "sha256": "c7825ef2eaa2627178b3e3e28fd60283709932cb2d63d0d5204098c6bac9540f"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/chromebathroomhinge3dmodel_tripo_part_2_basecolor.JPEG",
+    "bytes": 68715,
+    "sha256": "67e65329bc29023841848ba41cd970dd9e6c442fce42178e0605d178cd935f1f"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/chromebathroomhinge3dmodel_tripo_part_4_basecolor.JPEG",
+    "bytes": 1984,
+    "sha256": "be2720348c01e52acac60a644ec2be8244fa1461693b93246e3fbc385ace0e02"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/chromebathroomhinge3dmodel_tripo_part_5_basecolor.JPEG",
+    "bytes": 4408,
+    "sha256": "b6019b205db15526391150c1969619c50a7394f10645491a7a408a25035a11db"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/chromebathroomhinge3dmodel_tripo_part_6_basecolor.JPEG",
+    "bytes": 51380,
+    "sha256": "6b5c439254c24bd585029be2b5b2a3edfcb8c4bc41ec311aebb596f6f23a34f0"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/chromebathroomhinge3dmodel_tripo_part_7_basecolor.JPEG",
+    "bytes": 2212,
+    "sha256": "4be3afdf7f07def3cdfcd8440b6130c6591af15506e49bfcff7ce998a44cd807"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/chromebathroomhinge3dmodel_tripo_part_9_basecolor.JPEG",
+    "bytes": 94341,
+    "sha256": "6c6db780e52070a617c2af004443ad8b6584648905a206dc2d9dd1bccfe7032c"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/color_165165165.hdr",
+    "bytes": 109,
+    "sha256": "46872d0e369948ccf15b173ab6da6afdd6c6b31b5920096a0c153887b300f07c"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/entry_door_ebony_stripe.png",
+    "bytes": 2890815,
+    "sha256": "0c5520f4232deffe022e262f71aa0407767f4b586ac90e45c13a29fc8236fee3"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/grey_marble_nightstand.png",
+    "bytes": 1142518,
+    "sha256": "c392ea9dcf5bf464d6e9b6052f6095699d2fd7d3c4ac2e6e11e099447c02658c"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/headboard_dark_wood.png",
+    "bytes": 514870,
+    "sha256": "591338eefdc1e3e9e3ea79b2be197692afcdf071ffe5f73bdc9e4e3a0c5b4c96"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/hotel_satin_stripes.png",
+    "bytes": 1425,
+    "sha256": "25962fa27b3f8e529fcff8c44e4f2040078e40bc80f7ea7d8de8985ac52b2274"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/reference_counter_marble.png",
+    "bytes": 488429,
+    "sha256": "2cf4f7cd1727c9c2dc50c36c55643613df5363023c8c445d41b75d821a45f33a"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/shampoobottle3dmodel_basecolor.JPEG",
+    "bytes": 3958703,
+    "sha256": "82b082abbf02081e6bb81254381bec939d0333b8466af6f01e78332a2e67b628"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/sofa_boucle_greige.png",
+    "bytes": 1980293,
+    "sha256": "766644b024c47b6e3b43759129d7e1607763f3bc9cf03b3306f521281cd50d95"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/tv_tv_AlbedoTransparency.png",
+    "bytes": 441720,
+    "sha256": "433abaf188f8c21aa0cca490cd5c721eaa025a1e9c65f3dbc2370feb20b4a882"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/vanity_black_granite.png",
+    "bytes": 713289,
+    "sha256": "5ea53fb564130bb17825155c8d83f879d1f2d51571f344d88619586f6bad3374"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/WALL WHITE.jpg",
+    "bytes": 1486,
+    "sha256": "568bead908d97169d43891870a3a259626c3b3c2d672c9594e1eeb9942811794"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/wardrobesliding3dmodel_tripo_part_107_basecolor_warm.JPEG",
+    "bytes": 165253,
+    "sha256": "e9241f99881be2b0ff1a0b62d4eeca9d69032f5b8d6333f82f6781814f72eabb"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/wardrobesliding3dmodel_tripo_part_116_basecolor.JPEG",
+    "bytes": 1029,
+    "sha256": "a5a3fce3b7fd90d98f5cc4f7673fb5bc0f04c597955adfff74921b4fd5a707a1"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/wardrobesliding3dmodel_tripo_part_118_basecolor.JPEG",
+    "bytes": 1006,
+    "sha256": "0049a64a6aad400f690ef747fcf30a34f9e91ddbc707a7c9108662c61f1a85ed"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/wardrobesliding3dmodel_tripo_part_119_basecolor.JPEG",
+    "bytes": 1045,
+    "sha256": "35927fcd85c5285112a9248f9c1ed3347cab1946fb1581c7af4900c9e1e12f92"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/wardrobesliding3dmodel_tripo_part_120_basecolor.JPEG",
+    "bytes": 896,
+    "sha256": "5470f9e33608717e144326989cccea2cc68e85826d7440a5698cacecae4f6961"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/wardrobesliding3dmodel_tripo_part_125_basecolor_warm.JPEG",
+    "bytes": 72708,
+    "sha256": "e22a75c6dc22d9e3ed69b64e5fcb85d3b1798822a1808b762f63dbafebd0eeb1"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/wardrobesliding3dmodel_tripo_part_139_basecolor.JPEG",
+    "bytes": 1079,
+    "sha256": "e0a2f8320ccc4f3237daa26ba611af0949b285b18d8aaed6594fe980d7de625e"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/wardrobesliding3dmodel_tripo_part_78_basecolor.JPEG",
+    "bytes": 54305,
+    "sha256": "6ff1d796d43d133aa04de395a10ba302ee0eea859c4ffe1db4535f916b8899b9"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/wood_floor_nor_gl_longplank_2k.jpg",
+    "bytes": 771154,
+    "sha256": "5156a55377e47e54b0d1fde8256a2032ecc6847d3fcaeb6397cf4a6becdcfbfc"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/wood_floor_Rough_satin_longplank_2k.jpg",
+    "bytes": 954966,
+    "sha256": "5e04528dc4971ae1519fe7fa3928a2e863ef9ac0655f210ce8b1a23840d3ab87"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/wood_floor_video_tone_2k.jpg",
+    "bytes": 1505734,
+    "sha256": "2c2444c920caa79f5e1bbbde3e7f652547a1b21091ab2532be6aa03869595eb8"
+  },
+  {
+    "path": "assets/scenes/room7052/textures/woodenbench3dmodel_basecolor.JPEG",
+    "bytes": 3402387,
+    "sha256": "194826b28223aee7631f77994dd8513565f5aa9b29f39eb9be6073f4c44a3dee"
+  }
+]
